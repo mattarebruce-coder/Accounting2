@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Gurel CPA</title>
+    <meta
+      name="description"
+      content="Contact Gurel CPA to schedule a free consultation for tax preparation, international tax, or nonprofit services."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" data-header>
+        <div class="container nav-bar">
+          <a class="brand" href="../index.html">
+            <span class="brand-mark">GC</span>
+            <span class="brand-copy">
+              <strong>Gurel CPA</strong>
+              <span>Tax strategy with a global view</span>
+            </span>
+          </a>
+          <nav class="nav-links" aria-label="Primary">
+            <a href="../index.html">Home</a>
+            <a href="../tax-preparation/index.html">Tax Preparation</a>
+            <a href="../international-tax/index.html">International Tax</a>
+            <a href="../nonprofit-services/index.html">Nonprofit Services</a>
+            <a href="../current-news/index.html">News</a>
+            <a href="../about/index.html">About</a>
+            <a class="active" href="index.html">Contact</a>
+          </nav>
+          <div class="nav-cta">
+            <a class="button button-secondary" href="../current-news/index.html">Latest insights</a>
+            <a class="button button-primary" href="#consultation">Free consultation</a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container page-hero-grid">
+            <div class="page-hero-copy">
+              <span class="eyebrow">Contact</span>
+              <h1>Start with a free consultation.</h1>
+              <p class="lead">
+                Share a few details about your situation and the service you need. This page gives the site a proper
+                conversion path instead of a simple contact stub.
+              </p>
+            </div>
+            <aside class="page-hero-card">
+              <div class="card-kicker">Service areas</div>
+              <h3>Reach out about:</h3>
+              <ul class="list-checks">
+                <li>Tax preparation and planning</li>
+                <li>International tax and expat compliance</li>
+                <li>Nonprofit accounting and Form 990 support</li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section" id="consultation">
+          <div class="container contact-grid">
+            <article class="contact-card">
+              <span class="eyebrow">Inquiry form</span>
+              <h2>Tell us what you need.</h2>
+              <form
+                action="https://formspree.io/f/mpqoyalg"
+                method="POST"
+                data-contact-form
+              >
+                <input type="hidden" name="subject" value="New Gurel CPA inquiry" />
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required />
+                  </div>
+                  <div class="field">
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" placeholder="name@example.com" required />
+                  </div>
+                  <div class="field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" />
+                  </div>
+                  <div class="field">
+                    <label for="service">Service needed</label>
+                    <select id="service" name="service">
+                      <option>Tax Preparation</option>
+                      <option>International Tax</option>
+                      <option>Nonprofit Services</option>
+                      <option>General Inquiry</option>
+                    </select>
+                  </div>
+                  <div class="field field-full">
+                    <label for="details">Briefly describe your situation</label>
+                    <textarea
+                      id="details"
+                      name="message"
+                      placeholder="Deadlines, location, filing history, or the questions you want to discuss."
+                      required
+                    ></textarea>
+                  </div>
+                </div>
+                <div style="margin-top: 1rem;">
+                  <button class="button button-primary" type="submit" data-submit-button>Request consultation</button>
+                </div>
+                <p class="card-kicker" style="margin-top: 1rem;">
+                  Your message will be sent securely through Formspree.
+                </p>
+              </form>
+            </article>
+
+            <div class="article-sidebar">
+              <article class="contact-card">
+                <span class="eyebrow">What to expect</span>
+                <h3>A short first conversation focused on fit and next steps.</h3>
+                <p>The goal is to understand your situation quickly, identify the main issue, and decide what support makes sense.</p>
+              </article>
+              <article class="contact-card">
+                <span class="eyebrow">Working together</span>
+                <ul class="list-checks">
+                  <li>Local clients in Washington and Idaho</li>
+                  <li>Online support for clients across the United States and abroad</li>
+                  <li>Clear communication around documents, timing, and scope</li>
+                </ul>
+              </article>
+              <article class="contact-card">
+                <span class="eyebrow">Read before you reach out</span>
+                <p>Browse the news section if you want a quick orientation to international tax, Form 990 strategy, or planning around major life changes.</p>
+                <a class="button button-ghost" href="../current-news/index.html">Visit current news</a>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="copyright">Copyright <span data-year></span> Gurel CPA. All rights reserved.</div>
+        </div>
+      </footer>
+    </div>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>
